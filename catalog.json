@@ -38,6 +38,78 @@
    }
   },
   {
+   "id": "istanbul",
+   "name": "Istanbul",
+   "names": {
+    "es": "Estambul"
+   },
+   "country": "TR",
+   "bbox": [
+    40.9549,
+    28.6436,
+    41.2795,
+    29.1145
+   ],
+   "timeZone": "Europe/Istanbul",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/istanbul/walk.bin",
+     "bytes": 9988156,
+     "sha256": "7bc04fc1a3feadb4b5f033d13c03020e488964ff20921c9012d71734978ec02c"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/istanbul/drive.bin",
+     "bytes": 10333952,
+     "sha256": "d23ad8b55bfe58a5400341a507fe1e02e977342f0926404d56a1421d6a2989a4"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/istanbul/places.bin",
+     "bytes": 3681664,
+     "sha256": "4e3c37ccf1d24e46757a9e31c77b5f78cdb0f8383947a74eba9a1030c91cdaf0"
+    }
+   }
+  },
+  {
+   "id": "london",
+   "name": "London",
+   "names": {
+    "es": "Londres"
+   },
+   "country": "GB",
+   "bbox": [
+    51.269,
+    -0.5351,
+    51.713,
+    0.3261
+   ],
+   "timeZone": "Europe/London",
+   "updated": "2026-12",
+   "source": "Bus Open Data Service, UK Department for Transport (OGL v3.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/london/walk.bin",
+     "bytes": 45812956,
+     "sha256": "faf4bd796da98c1d0daf1065186bad5c2c0ed00e4da0a72a456329565fa0a7ff"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/london/drive.bin",
+     "bytes": 18048804,
+     "sha256": "8d5d23dce0c90bbc3fef5c7bb3a5487d41d306d94279aaedf25e2168f54b739e"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/london/places.bin",
+     "bytes": 7233908,
+     "sha256": "a609f2ae7bc564ad480df5754daec51aea85049819d62d4f38769dc99e3e3822"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/london/transit.json",
+     "bytes": 3017836,
+     "sha256": "6bfdd56e21ad0ae1c41cde2455191d07f9507c0c198865140cc6fa94a6b8582f"
+    }
+   }
+  },
+  {
    "id": "mexico-city",
    "name": "Mexico City",
    "names": {
