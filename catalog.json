@@ -41,6 +41,42 @@
    }
   },
   {
+   "id": "antalya",
+   "name": "Antalya",
+   "country": "TR",
+   "bbox": [
+    36.7748,
+    30.4676,
+    37.1598,
+    31.1181
+   ],
+   "timeZone": "Europe/Istanbul",
+   "updated": "2026-12",
+   "source": "KentKart Antalya, community GTFS by Egezenn (CC0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/antalya/walk.bin",
+     "bytes": 3931668,
+     "sha256": "d0b7b64f154dda8c6124993fa0257371675ea7bfa6f8799e71657fcb30fe1183"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/antalya/drive.bin",
+     "bytes": 2710800,
+     "sha256": "4f0e31f94454ff9ce09c06d53079edb90f97de917a44dc02ea787584f5b0eb1c"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/antalya/places.bin",
+     "bytes": 329720,
+     "sha256": "ffeeeb32880c56774ad6960eb9ab1047953533ef9e62545197552b4c304dae9a"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/antalya/transit.json",
+     "bytes": 612154,
+     "sha256": "97a02efedbd5254879cd15a121e4dfa6b9cfc9b9be6ce7b5a738a3a40358e6f3"
+    }
+   }
+  },
+  {
    "id": "athens",
    "name": "Athens",
    "names": {
@@ -140,8 +176,8 @@
     },
     "transit.json": {
      "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/bangkok/transit.json",
-     "bytes": 3044999,
-     "sha256": "3a2590e31430df6b854dde2845143015b3b6eb6bc1eb3676531293026c1be9cb"
+     "bytes": 2833704,
+     "sha256": "f2357c9f22c14e3c89b28f81cdd2e1261e5f732864c840efa3350b22b60450bb"
     }
    }
   },
@@ -178,6 +214,45 @@
      "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/barcelona/transit.json",
      "bytes": 942841,
      "sha256": "8af427c38376c3f28cc64a89be72b25abc60106126c7640daa7971bf3c328f4e"
+    }
+   }
+  },
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "names": {
+    "es": "Berlín"
+   },
+   "country": "DE",
+   "bbox": [
+    52.323,
+    13.0602,
+    52.6941,
+    13.7799
+   ],
+   "timeZone": "Europe/Berlin",
+   "updated": "2026-12",
+   "source": "VBB Verkehrsverbund Berlin-Brandenburg (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/berlin/walk.bin",
+     "bytes": 40305612,
+     "sha256": "0739b54d89ae36cacd038f76533eb2bc596c3881507c8f925845437323e3792c"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/berlin/drive.bin",
+     "bytes": 6611772,
+     "sha256": "04988b01bc19d0f2624ee6fb51950658facf6c199aed3b75e18a5bfefbfde438"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/berlin/places.bin",
+     "bytes": 3796488,
+     "sha256": "b1fe9a626ef6a3d8dbc33ce53d83dcfab2843b622c1d31cb6f368b640bef1dff"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/berlin/transit.json",
+     "bytes": 2725629,
+     "sha256": "2cd4561bb1de600ed71f418a558b42246cf00f82c9ceb85a75778d8e9167c822"
     }
    }
   },
@@ -313,6 +388,42 @@
      "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/cancun/places.bin",
      "bytes": 512800,
      "sha256": "70cbaf77f8416304b3d6b840cb86367da6dfb0470bbfe0a84e5f528bc9b609ba"
+    }
+   }
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "country": "IN",
+   "bbox": [
+    28.4115,
+    76.9479,
+    28.7687,
+    77.4981
+   ],
+   "timeZone": "Asia/Kolkata",
+   "updated": "2026-12",
+   "source": "Delhi Metro, Delhi buses and NCRTC via Open Transit Data Delhi",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/delhi/walk.bin",
+     "bytes": 15128316,
+     "sha256": "f8b96e5b07d1b6f05b07c7d6dc37cb964620635bc1f61c53cf24c5bc0a30b492"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/delhi/drive.bin",
+     "bytes": 14153740,
+     "sha256": "f362fee22209db3e361c050e01f02acea50ec4a3f9f5ad03b8e2df0c23b5660d"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/delhi/places.bin",
+     "bytes": 1102752,
+     "sha256": "60ddb2470a3fcb11baae2dadfd2cdf1cd340423c1cb8c9cbdc8b9a6257dab55e"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/delhi/transit.json",
+     "bytes": 3758738,
+     "sha256": "025bc137b86a7a3f01e5393ca6e59a25f3bbe294b2365bfd9f9e85624c739368"
     }
    }
   },
@@ -713,8 +824,8 @@
     },
     "transit.json": {
      "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/london/transit.json",
-     "bytes": 3017836,
-     "sha256": "6bfdd56e21ad0ae1c41cde2455191d07f9507c0c198865140cc6fa94a6b8582f"
+     "bytes": 2947429,
+     "sha256": "d408820e62ebeddb57c35a37cc0093992f4968d901618efe7b118584b1318eeb"
     }
    }
   },
@@ -1177,6 +1288,45 @@
      "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/osaka/places.bin",
      "bytes": 3289660,
      "sha256": "e2a75132c3465b323e41ee330fd943ff3692a8ff9a105c283211f05b6279edb4"
+    }
+   }
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "names": {
+    "es": "París"
+   },
+   "country": "FR",
+   "bbox": [
+    48.6494,
+    2.0588,
+    49.0406,
+    2.7858
+   ],
+   "timeZone": "Europe/Paris",
+   "updated": "2026-12",
+   "source": "Île-de-France Mobilités (ODbL)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/paris/walk.bin",
+     "bytes": 41224856,
+     "sha256": "b6423583554e6326de518b864e055082a86b4ac1b395d196a9eb465acf036e32"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/paris/drive.bin",
+     "bytes": 10960020,
+     "sha256": "b83e950adf2461cc4079e78a0c715bf0e0a9653a08e4b40c18dfb6e7c163bbac"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/paris/places.bin",
+     "bytes": 7173552,
+     "sha256": "05ac24ddedaf5f2da6b10ba072eb60e6fa6bc1f43f037524e829201e107f44fd"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/paris/transit.json",
+     "bytes": 3351218,
+     "sha256": "3db4e5dec845efb9bc0bfd16b3b6f1fcc14013b1a33d60c304cbc8d6566be249"
     }
    }
   },
