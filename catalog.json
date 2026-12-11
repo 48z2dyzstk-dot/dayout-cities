@@ -2,6 +2,42 @@
  "version": 1,
  "cities": [
   {
+   "id": "bangkok",
+   "name": "Bangkok",
+   "country": "TH",
+   "bbox": [
+    13.5682,
+    100.3293,
+    14.0298,
+    100.8218
+   ],
+   "timeZone": "Asia/Bangkok",
+   "updated": "2026-12",
+   "source": "OTP Thailand, Namtang (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/bangkok/walk.bin",
+     "bytes": 23726880,
+     "sha256": "6d78aff15aa8e1680277c331ee9713e823ee75c2535202b5349b4dd8be59ebbd"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/bangkok/drive.bin",
+     "bytes": 20243176,
+     "sha256": "f5f99b33a38ccdd266726a61d3967e8b82d7deff0eab4069747f112f59471e05"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/bangkok/places.bin",
+     "bytes": 3460172,
+     "sha256": "c90f5280aa9b88317e94223f37dcb3c709902a90be48ea75cdaeec73f6a780d0"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/bangkok/transit.json",
+     "bytes": 3044999,
+     "sha256": "3a2590e31430df6b854dde2845143015b3b6eb6bc1eb3676531293026c1be9cb"
+    }
+   }
+  },
+  {
    "id": "mexico-city",
    "name": "Mexico City",
    "names": {
