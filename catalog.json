@@ -77,6 +77,75 @@
    }
   },
   {
+   "id": "barcelona",
+   "name": "Barcelona",
+   "country": "ES",
+   "bbox": [
+    41.2734,
+    2.0168,
+    41.4893,
+    2.2826
+   ],
+   "timeZone": "Europe/Madrid",
+   "updated": "2026-12",
+   "source": "TMB, AMB, FGC, TRAM, Renfe Rodalies",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/barcelona/walk.bin",
+     "bytes": 10486768,
+     "sha256": "f274407885a918ce24d9721869f1ec26635c9fe4286f93b21765652028853021"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/barcelona/drive.bin",
+     "bytes": 1671140,
+     "sha256": "aa87fe77af6b9c71c1ec9ac8e898959b71a9c647dc3ff19c18ed0f9ede95a93b"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/barcelona/places.bin",
+     "bytes": 2061576,
+     "sha256": "d8958a444f9bc6926521979d1fdb6ba00880f197201dc5e1d6bd26ee5284513c"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/barcelona/transit.json",
+     "bytes": 942841,
+     "sha256": "8af427c38376c3f28cc64a89be72b25abc60106126c7640daa7971bf3c328f4e"
+    }
+   }
+  },
+  {
+   "id": "ho-chi-minh-city",
+   "name": "Ho Chi Minh City",
+   "names": {
+    "es": "Ciudad Ho Chi Minh"
+   },
+   "country": "VN",
+   "bbox": [
+    10.6704,
+    106.5165,
+    10.9099,
+    106.8598
+   ],
+   "timeZone": "Asia/Ho_Chi_Minh",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/ho-chi-minh-city/walk.bin",
+     "bytes": 10184940,
+     "sha256": "e3628f0d4421eba8cab0597e4a8f88803d46e08e76368dae62d18465cb17d9fb"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/ho-chi-minh-city/drive.bin",
+     "bytes": 8963252,
+     "sha256": "eb011124048f3958b7e1492061496705846b3fcb6dd6fc4b65253ba99283c443"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/ho-chi-minh-city/places.bin",
+     "bytes": 1595064,
+     "sha256": "13eff69f9735de227f1799fdabb18a896d553a1e51756c54e63f47ab13fd8b22"
+    }
+   }
+  },
+  {
    "id": "istanbul",
    "name": "Istanbul",
    "names": {
@@ -145,6 +214,45 @@
      "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/london/transit.json",
      "bytes": 3017836,
      "sha256": "6bfdd56e21ad0ae1c41cde2455191d07f9507c0c198865140cc6fa94a6b8582f"
+    }
+   }
+  },
+  {
+   "id": "los-angeles",
+   "name": "Los Angeles",
+   "names": {
+    "es": "Los Ángeles"
+   },
+   "country": "US",
+   "bbox": [
+    33.6837,
+    -118.5095,
+    34.2248,
+    -117.9802
+   ],
+   "timeZone": "America/Los_Angeles",
+   "updated": "2026-12",
+   "source": "LA Metro, LADOT, Big Blue Bus, Metrolink, OCTA",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/los-angeles/walk.bin",
+     "bytes": 38494776,
+     "sha256": "f719dbd099c3db570c8d3903d622cfab9aa25f9e77ba8d8630ce7821fa8309d6"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/los-angeles/drive.bin",
+     "bytes": 16534504,
+     "sha256": "b7096a8be84c13deda7f349be5c837cfe562619610eaca52faeab00fada10204"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/los-angeles/places.bin",
+     "bytes": 2994392,
+     "sha256": "7612c625eddba4c2d00ccc7b9fad68d8abca220a3e464a29d6244d1b32d2263d"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/los-angeles/transit.json",
+     "bytes": 1627229,
+     "sha256": "3edaad57381f7a1a07fe636d7b6c14529a090986edecbd2639557003be2fbcee"
     }
    }
   },
@@ -403,6 +511,45 @@
      "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/tokyo/transit.json",
      "bytes": 532599,
      "sha256": "22c28c210ed77b186acaa3e4ebfed9c84ee8ce7a09397fa766e1b77412e5cae5"
+    }
+   }
+  },
+  {
+   "id": "vienna",
+   "name": "Vienna",
+   "names": {
+    "es": "Viena"
+   },
+   "country": "AT",
+   "bbox": [
+    48.1028,
+    16.1536,
+    48.3437,
+    16.6149
+   ],
+   "timeZone": "Europe/Vienna",
+   "updated": "2026-12",
+   "source": "Wiener Linien (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/vienna/walk.bin",
+     "bytes": 12759712,
+     "sha256": "2ab08d1d7343472607cc8e28da559cdc79b4676acf3c462d32fecb16e7c3a60a"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/vienna/drive.bin",
+     "bytes": 2171416,
+     "sha256": "8ee66dbee83112d564ccdded03d8f91bcd34cfa023df2d5d60bb2a2eeeed4a57"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/vienna/places.bin",
+     "bytes": 1914056,
+     "sha256": "07cd34d2082aeb90201b0760f3ed85dc3acaa99e950ff31a11739503e95c8a86"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/vienna/transit.json",
+     "bytes": 625158,
+     "sha256": "a0172dad52e41cd1300bbb89e3a93a336807c3fdec7ea3d0d0387a9e0726dfac"
     }
    }
   }
