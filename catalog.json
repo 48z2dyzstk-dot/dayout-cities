@@ -2,6 +2,45 @@
  "version": 1,
  "cities": [
   {
+   "id": "amsterdam",
+   "name": "Amsterdam",
+   "names": {
+    "es": "Ámsterdam"
+   },
+   "country": "NL",
+   "bbox": [
+    52.241,
+    4.6678,
+    52.4648,
+    5.0671
+   ],
+   "timeZone": "Europe/Amsterdam",
+   "updated": "2026-12",
+   "source": "OVapi / NDOV Loket (CC0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/amsterdam/walk.bin",
+     "bytes": 8809512,
+     "sha256": "8a21326c9a5fc897d078d66c6b9a0d03b706f0de56a37291ccf9e36fba98fe3b"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/amsterdam/drive.bin",
+     "bytes": 2499008,
+     "sha256": "c6f3e925b7fe096ccf6952ebeda2496453cec8a36adc48de4ec92d7c12d170b0"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/amsterdam/places.bin",
+     "bytes": 1257384,
+     "sha256": "841049659d613c6b03f99c12a071eb129f3f79d7a8b212003146a6be757abf57"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/amsterdam/transit.json",
+     "bytes": 905743,
+     "sha256": "7d1def59a2d0739c59a884ef0ef537bdb1ba359a70104a67a0be2e53cc2923f7"
+    }
+   }
+  },
+  {
    "id": "bangkok",
    "name": "Bangkok",
    "country": "TH",
@@ -145,6 +184,225 @@
      "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/mexico-city/transit.json",
      "bytes": 1014825,
      "sha256": "7e1046061cba6389c1f8597b0dba8b014fe22e3c439a2cb212a49a685f8698f6"
+    }
+   }
+  },
+  {
+   "id": "miami",
+   "name": "Miami",
+   "country": "US",
+   "bbox": [
+    25.6445,
+    -80.3359,
+    25.87,
+    -80.1189
+   ],
+   "timeZone": "America/New_York",
+   "updated": "2026-12",
+   "source": "Miami-Dade Transit, City of Miami Beach, Tri-Rail, Brightline",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/miami/walk.bin",
+     "bytes": 8242684,
+     "sha256": "b3435b44e16970dcb48a735defe0931fc69d0f84c6e2dd79be72cf419410704e"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/miami/drive.bin",
+     "bytes": 2895192,
+     "sha256": "419082189969a261823df027c87cbfb3c6c90a73092633b16d2e73ca5bf21b84"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/miami/places.bin",
+     "bytes": 464940,
+     "sha256": "850a02351d979765446765cbab9a3980a9af3b094a67c13eb6373cb5b0a028fe"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/miami/transit.json",
+     "bytes": 456369,
+     "sha256": "74cae22727c09312faa7a3972c40bef05d208c88609b4e1d2122235400065356"
+    }
+   }
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "names": {
+    "es": "Bombay"
+   },
+   "country": "IN",
+   "bbox": [
+    18.8793,
+    72.7823,
+    19.2852,
+    73.0686
+   ],
+   "timeZone": "Asia/Kolkata",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/mumbai/walk.bin",
+     "bytes": 3803100,
+     "sha256": "cd5f671bfc35be454ddb65077f47a42d0545b942058b2c228d2cfccdb99c1b15"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/mumbai/drive.bin",
+     "bytes": 3467668,
+     "sha256": "19122569b67a1a8af04086dcb75f01f88136fcc5f76105adb73e68fb73a88345"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/mumbai/places.bin",
+     "bytes": 769596,
+     "sha256": "e6d27b9745c65fe613fab5aaeca16466edcfa1712f6e7561f792493476646062"
+    }
+   }
+  },
+  {
+   "id": "new-york",
+   "name": "New York",
+   "names": {
+    "es": "Nueva York"
+   },
+   "country": "US",
+   "bbox": [
+    40.4962,
+    -74.2909,
+    40.9378,
+    -73.6653
+   ],
+   "timeZone": "America/New_York",
+   "updated": "2026-12",
+   "source": "MTA, PATH, NYC Ferry, Staten Island Ferry",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/new-york/walk.bin",
+     "bytes": 47098132,
+     "sha256": "6af437f2651db1bac9ec35c93a63624078a60f11f73bc43538cbe67dc7ba7234"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/new-york/drive.bin",
+     "bytes": 11162356,
+     "sha256": "9acc933783dd966299d859e600df1bb35762b8003b8d979494b9a7f4ddfe2a16"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/new-york/places.bin",
+     "bytes": 5010496,
+     "sha256": "c9185f4f00c35db217c8a4ebdb67e511773dab128134747359161c492b028817"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/new-york/transit.json",
+     "bytes": 2292737,
+     "sha256": "abffedaebd8bc1b0f66a07653b5c60a5fe941e64a38c8dba0ec4f807ef9a736e"
+    }
+   }
+  },
+  {
+   "id": "prague",
+   "name": "Prague",
+   "names": {
+    "es": "Praga"
+   },
+   "country": "CZ",
+   "bbox": [
+    49.9257,
+    14.1897,
+    50.1945,
+    14.74
+   ],
+   "timeZone": "Europe/Prague",
+   "updated": "2026-12",
+   "source": "PID, Prague Integrated Transport (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/prague/walk.bin",
+     "bytes": 14068836,
+     "sha256": "f1bffae82b857609800dc44e140c6f31233f06ef774cf03bb4cd6d40ab1b9fda"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/prague/drive.bin",
+     "bytes": 3470360,
+     "sha256": "9d257e7b3c129ff695d58b4bc0eb4a0ed3204d3e4b33c3c7fdf13c6271193c6f"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/prague/places.bin",
+     "bytes": 1469480,
+     "sha256": "6cebcc7572c18f1aa03b7d085c77066aade81bcedc743cb5242a9a7a4333f902"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/prague/transit.json",
+     "bytes": 153154,
+     "sha256": "1291b3716cc31668f556de6a230645cc211840364adeccadbab797502788f4d2"
+    }
+   }
+  },
+  {
+   "id": "seoul",
+   "name": "Seoul",
+   "names": {
+    "es": "Seúl"
+   },
+   "country": "KR",
+   "bbox": [
+    37.3727,
+    126.7294,
+    37.7315,
+    127.2357
+   ],
+   "timeZone": "Asia/Seoul",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/seoul/walk.bin",
+     "bytes": 17487500,
+     "sha256": "b9612e4b10a8c74c083e52e235ccb907efa588e7a6bef724700f5a0e25b276b4"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/seoul/drive.bin",
+     "bytes": 9528524,
+     "sha256": "b43303abd7d2229e2821e6c7952b2ed7d3117a7753814b41de8fd58499fe1c15"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/seoul/places.bin",
+     "bytes": 7183844,
+     "sha256": "d026e9721c466c651b847bd2cd9a0d21c98266109e44c41fcaec168241ad5bba"
+    }
+   }
+  },
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "names": {
+    "es": "Tokio"
+   },
+   "country": "JP",
+   "bbox": [
+    35.5525,
+    139.6012,
+    35.8008,
+    139.9461
+   ],
+   "timeZone": "Asia/Tokyo",
+   "updated": "2026-12",
+   "source": "Tokyo Metropolitan Bureau of Transportation, Toei (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/tokyo/walk.bin",
+     "bytes": 24659588,
+     "sha256": "2f7111dbaed62fe4ce44ee185f29eb24e03503cd76ca37b4586cb87ec214ffee"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/tokyo/drive.bin",
+     "bytes": 11851252,
+     "sha256": "16baa3c5a2d97b98e1db67b5c059d32a661fed343802c73f4c652f4c87dd7351"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/tokyo/places.bin",
+     "bytes": 4587868,
+     "sha256": "57767f996f0291533a339e571da62eea56b50c7912a15c953411c7314aad352d"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/48z2dyzstk-dot/dayout-cities/main/tokyo/transit.json",
+     "bytes": 532599,
+     "sha256": "22c28c210ed77b186acaa3e4ebfed9c84ee8ce7a09397fa766e1b77412e5cae5"
     }
    }
   }
